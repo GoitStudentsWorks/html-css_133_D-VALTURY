@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/html-project-04/",
+    "build": "vite build --base=/html-css_133_D-VALTURY/",
     "preview": "vite preview"
   },
   "devDependencies": {
